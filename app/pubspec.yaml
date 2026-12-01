@@ -41,7 +41,7 @@ dev_dependencies:
   mocktail: ^1.0.5
   retrofit_generator: ^10.2.11
   riverpod_generator: ^4.0.9
-  swagger_parser: ^1.44.3
+  swagger_parser: ^2.4.0
   very_good_analysis: ^11.0.0
 flutter:
   uses-material-design: true
